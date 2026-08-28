@@ -1,8 +1,8 @@
 # Política de Privacidad de Lavender Zener Cards
 
-**Última actualización: Julio de 2026**
+**Última actualización: Agosto de 2026**
 
-Lavender Zener Cards es una aplicación de percepción extrasensorial (ESP) diseñada para ofrecer un espacio de exploración personal y ludificación mediante el uso de las clásicas cartas Zener. La aplicación acompaña al usuario a desarrollar constancia y auto-observación estadística a través del registro de sus elecciones y estados internos individuales.
+Lavender Zener Cards es una aplicación de percepción extrasensorial (ESP) diseñada para ofrecer un espacio de exploración personal mediante el uso de las clásicas cartas Zener. La aplicación acompaña al usuario a desarrollar constancia y auto-observación estadística a través del registro de sus elecciones individuales.
 
 La aplicación está diseñada para funcionar sin registro de usuarios, sin cuentas y sin recopilación de datos personales.
 
@@ -16,7 +16,7 @@ Lavender Zener Cards no recopila información personal como tu nombre, correo el
 
 ### Contenido del usuario
 
-Lavender Zener Cards gestiona únicamente la información necesaria para el funcionamiento de las dinámicas de juego, tales como la selección de símbolos, el balance de monedas virtuales y la racha de días continuos participando (streak).
+Lavender Zener Cards gestiona únicamente la información necesaria para el funcionamiento de las dinámicas de juego, tales como la selección de símbolos, el canal sensorial elegido y la racha de días continuos participando (streak).
 
 Toda esta información permanece almacenada únicamente en el dispositivo del usuario. La aplicación no la envía a servidores externos ni la comparte con terceros.
 
@@ -24,12 +24,11 @@ Toda esta información permanece almacenada únicamente en el dispositivo del us
 
 ### Métricas locales
 
-La aplicación almacena de forma local información relacionada con el funcionamiento de los intentos y las métricas analíticas de calibración dentro del dispositivo del usuario, tales como:
+La aplicación almacena de forma local información relacionada con el funcionamiento de los intentos y las métricas de precisión dentro del dispositivo del usuario, tales como:
 
-* Registro de aciertos y fallos por carta.
-* Valores asignados de energía diaria y seguridad por intento.
-* Tiempos de reacción en milisegundos y canales sensoriales seleccionados.
-* Porcentajes máximos y mínimos (extremos) calculados para el patrón de auto-observación.
+- Registro de aciertos y fallos por carta.
+- Canal sensorial seleccionado en cada intento.
+- Porcentajes de precisión calculados por canal y precisión global.
 
 Estas métricas se guardan únicamente en el dispositivo del usuario y no son enviadas al desarrollador ni a ningún servidor externo.
 
